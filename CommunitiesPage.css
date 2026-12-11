@@ -1,0 +1,60 @@
+.communities-hero {
+  background: var(--navy);
+  color: var(--white);
+  padding: 56px 0 48px;
+  text-align: center;
+}
+.communities-hero h1 { color: var(--white); font-size: 2.2rem; margin: 10px 0 12px; }
+.communities-hero p { color: rgba(255,255,255,.7); margin-bottom: 32px; }
+.communities-search { max-width: 480px; margin: 0 auto; }
+.result-count { margin-top: 12px; font-size: 0.82rem; color: rgba(255,255,255,.5); }
+
+.communities-body { padding: 40px 0 80px; display: flex; flex-direction: column; gap: 16px; }
+.province-section { padding: 0; overflow: hidden; }
+.province-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--gray-800);
+  transition: background 0.15s;
+}
+.province-header:hover { background: var(--gray-50); }
+.province-left { display: flex; align-items: center; gap: 14px; }
+.province-symbol { font-size: 1.5rem; }
+.province-left h3 { margin: 0 0 2px; font-size: 1.1rem; color: var(--navy); }
+.province-count { font-size: 0.78rem; color: var(--gray-500); }
+.province-communities { border-top: 1px solid var(--gray-100); padding: 20px 24px; }
+.no-match { color: var(--gray-500); font-size: 0.875rem; padding: 8px 0; }
+
+.comm-list { display: flex; flex-direction: column; gap: 16px; }
+.comm-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px;
+  background: var(--gray-50);
+  border-radius: var(--radius-sm);
+}
+.comm-row-info { flex: 1; }
+.comm-row-info strong { display: block; color: var(--navy); font-size: 0.95rem; margin-bottom: 4px; }
+.comm-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  margin-bottom: 6px;
+}
+.comm-row-info p { font-size: 0.82rem; color: var(--gray-600); margin: 0; line-height: 1.5; }
+.comm-row-actions { display: flex; flex-direction: column; gap: 6px; flex-shrink: 0; }
+
+@media (max-width: 600px) {
+  .comm-row { flex-direction: column; }
+  .comm-row-actions { flex-direction: row; }
+}

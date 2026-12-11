@@ -1,0 +1,55 @@
+.calc-hero {
+  background: var(--navy);
+  color: var(--white);
+  padding: 56px 0 40px;
+  text-align: center;
+}
+.calc-hero h1 { color: var(--white); font-size: 2.4rem; margin: 10px 0 12px; }
+.calc-hero p { color: rgba(255,255,255,.7); max-width: 480px; margin: 0 auto; }
+
+.calc-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+
+.calc-controls h2 { margin-bottom: 28px; }
+.slider-group { margin-bottom: 28px; }
+.slider-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 0.9rem; color: var(--gray-700); }
+.slider-label strong { font-size: 1rem; color: var(--purple); }
+.slider {
+  width: 100%;
+  -webkit-appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: linear-gradient(to right, var(--purple) 0%, var(--purple) var(--val, 50%), var(--gray-200) var(--val, 50%));
+  outline: none;
+}
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--purple);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(124,58,237,.4);
+}
+.slider-minmax { display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--gray-400); margin-top: 4px; }
+.rate-note { font-size: 0.78rem; color: var(--gray-500); margin-top: 8px; }
+.rate-note a { color: var(--purple); }
+
+.calc-results { display: flex; flex-direction: column; gap: 16px; }
+.result-card { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; }
+.result-icon { width: 44px; height: 44px; border-radius: 50%; background: var(--purple-100); display: flex; align-items: center; justify-content: center; color: var(--purple); margin-bottom: 4px; }
+.annual-icon { background: #fef3c7; color: var(--gold); }
+.clients-icon { background: #dcfce7; color: #16a34a; }
+.result-label { font-size: 0.8rem; color: var(--gray-500); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.result-amount { font-size: 2rem; font-weight: 800; color: var(--navy); }
+.highlight-card .result-amount { color: var(--purple); font-size: 2.4rem; }
+.annual { color: var(--gold); }
+.clients-amt { color: #16a34a; }
+.result-sub { font-size: 0.78rem; color: var(--gray-500); }
+
+.cta-box { background: var(--purple-50); border-radius: var(--radius); padding: 24px; text-align: center; }
+.cta-box p { color: var(--gray-700); margin-bottom: 16px; font-size: 0.9rem; }
+.disclaimer { font-size: 0.72rem; color: var(--gray-400); text-align: center; line-height: 1.6; padding: 0 8px; }
+
+@media (max-width: 768px) {
+  .calc-layout { grid-template-columns: 1fr; }
+}
